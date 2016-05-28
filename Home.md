@@ -1,1 +1,3 @@
-Welcome to the liosk-platform wiki!
+Welcome to the LIOSK Platform wiki!
+
+
